@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ร้านสั่งของออนไลน์</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Prompt', sans-serif;
+            background-color: #fff0f5;
+            color: #333;
+        }
+        header {
+            background-color: #ffc0cb;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: white;
+        }
+        nav {
+            background-color: #ffe4e1;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #d63384;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            padding: 30px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background-color: #fff;
+            border: 2px solid #ffc0cb;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .product:hover {
+            transform: scale(1.05);
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .product h3 {
+            color: #e75480;
+        }
+        .product button {
+            background-color: #ff69b4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .product button:hover {
+            background-color: #ff85c1;
+        }
+        footer {
+            background-color: #ffc0cb;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌸 ร้านของขวัญพาสเทล 🌸</h1>
+    </header>
+
+    <nav>
+        <a href="#">หน้าแรก</a>
+        <a href="#">สินค้า</a>
+        <a href="#">เกี่ยวกับเรา</a>
+        <a href="#">ติดต่อ</a>
+        <a href="#">ตะกร้าสินค้า</a>
+    </nav>
+
+    <div class="container">
+        <h2>สินค้าแนะนำ</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200.png?text=สินค้า+1" alt="สินค้า 1">
+                <h3>กล่องของขวัญพาสเทล</h3>
+                <p>ราคา: 299 บาท</p>
+                <button>สั่งซื้อ</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200.png?text=สินค้า+2" alt="สินค้า 2">
+                <h3>ตุ๊กตาหมีนุ่มนิ่ม</h3>
+                <p>ราคา: 459 บาท</p>
+                <button>สั่งซื้อ</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200.png?text=สินค้า+3" alt="สินค้า 3">
+                <h3>เทียนหอมโทนชมพู</h3>
+                <p>ราคา: 189 บาท</p>
+                <button>สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 ร้านของขวัญพาสเทล | All rights reserved.
+    </footer>
+
+</body>
+</html>
